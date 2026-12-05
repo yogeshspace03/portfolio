@@ -6,7 +6,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Yogesh A. - Aspiring Software Developer and B.Tech Information Technology student.">
-    <title>Yogesh A. | Aspiring Software Developer</title>
+    <title>Yogesh A | Aspiring Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
@@ -64,29 +70,36 @@
             </p>
         </section>
 
+
         <section id="skills">
             <h2>Technical Skills</h2>
 
-            <h3>Programming Languages</h3>
-            <ul>
-                <li>Python</li>
-                <li>C</li>
-                <li>Java</li>
-            </ul>
+            <article class="skill-card">
+                <h3>Programming Languages</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>C</li>
+                    <li>Java</li>
+                </ul>
+            </article>
 
-            <h3>Web Technologies</h3>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-            </ul>
+            <article class="skill-card">
+                <h3>Web Technologies</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </article>
 
-            <h3>Tools and Platforms</h3>
-            <ul>
-                <li>Visual Studio Code</li>
-                <li>Git and GitHub</li>
-                <li>Google Workspace</li>
-            </ul>
+            <article class="skill-card">
+                <h3>Tools and Platforms</h3>
+                <ul>
+                    <li>Visual Studio Code</li>
+                    <li>Git and GitHub</li>
+                    <li>Google Workspace</li>
+                </ul>
+            </article>
         </section>
 
         <section id="projects">
@@ -175,12 +188,14 @@
 
             <article>
                 <h3>Bachelor of Technology - Information Technology</h3>
+                <span class="education-status current">Currently Pursuing</span>
                 <p>Panimalar Engineering College, Chennai</p>
                 <p>2025 - 2029</p>
             </article>
 
             <article>
                 <h3>Higher Secondary Education</h3>
+                <span class="education-status completed">Completed</span>
                 <p>Peniel Matriculation Higher Secondary School, Chennai</p>
                 <p>Higher Secondary Certificate - 91%</p>
             </article>
@@ -189,74 +204,141 @@
         <section id="certifications">
             <h2>Certifications and Achievements</h2>
 
-            <ul>
-                <li>
-                    NPTEL - The Joy of Computing Using Python
-                    (Elite, 87%)
-                </li>
-                <li>
-                    NPTEL - Programming in Java
-                    (76/100)
-                </li>
-                <li>
-                    IBM SkillsBuild - Web Development Fundamentals
-                </li>
-                <li>
-                    Google Cloud - Introduction to Generative AI
-                </li>
-                <li>
-                    SmartBridge - ServiceNow Virtual Internship
-                </li>
-            </ul>
+            <div class="cert-grid">
+
+                <article class="cert-card">
+                    <span class="cert-provider">NPTEL</span>
+                    <h3>The Joy of Computing Using Python</h3>
+                    <p>Elite Certification</p>
+                    <span class="cert-score">87%</span>
+                </article>
+
+                <article class="cert-card">
+                    <span class="cert-provider">NPTEL</span>
+                    <h3>Programming in Java</h3>
+                    <p>Course Certification</p>
+                    <span class="cert-score">76/100</span>
+                </article>
+
+                <article class="cert-card">
+                    <span class="cert-provider">IBM</span>
+                    <h3>Web Development Fundamentals</h3>
+                    <p>SkillsBuild Certificate</p>
+                </article>
+
+                <article class="cert-card">
+                    <span class="cert-provider">GC</span>
+                    <h3>Introduction to Generative AI</h3>
+                    <p>Google Cloud</p>
+                </article>
+
+                <article class="cert-card">
+                    <span class="cert-provider">SB</span>
+                    <h3>ServiceNow Virtual Internship</h3>
+                    <p>SmartBridge</p>
+                </article>
+
+            </div>
         </section>
 
         <section id="contact">
-            <h2>Contact Me</h2>
 
-            <p>
-                Have a question or an opportunity to discuss?
-                Feel free to get in touch.
-            </p>
+            <div class="contact-heading">
+                <span>LET'S TALK</span>
+                <h2>Contact</h2>
+                <p>
+                    Open to internships, collaborations, and interesting
+                    conversations about software development.
+                </p>
+            </div>
 
-            <form action="#" method="post">
+            <div class="contact-layout">
 
-                <div>
-                    <label for="name">Your Name</label>
-                    <input
-                        type="text"
-                        id="name"
-                        name="name"
-                        placeholder="Enter your name"
-                        required
-                    >
+                <!-- Contact Information -->
+                <div class="contact-info-card">
+
+                    <h3>Yogesh A</h3>
+                    <p class="contact-role">
+                        Aspiring Software Developer & IT Student
+                    </p>
+
+                    <div class="contact-divider"></div>
+
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <span>EMAIL</span>
+                            <a href="mailto:yogesharumugam2103@gmail.com">
+                                yogesharumugam2103@gmail.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <div>
+                            <span>GITHUB</span>
+                            <a href="https://github.com/yogesharumugam2103"
+                            target="_blank" rel="noopener noreferrer">
+                                yogesharumugam2103
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </div>
+                        <div>
+                            <span>LINKEDIN</span>
+                            <a href="https://www.linkedin.com/in/a-yogesh/" target="_blank" rel="noopener noreferrer">
+                                a-yogesh
+                            </a>
+                        </div>
+                    </div>
+
                 </div>
 
-                <div>
-                    <label for="email">Email Address</label>
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="Enter your email"
-                        required
-                    >
+                <!-- Contact Form -->
+                <div class="contact-form-card">
+
+                    <form action="#" method="post">
+
+                        <div>
+                            <label for="name">NAME</label>
+                            <input type="text" id="name" name="name"
+                                placeholder="Your name" required>
+                        </div>
+
+                        <div>
+                            <label for="email">EMAIL</label>
+                            <input type="email" id="email" name="email"
+                                placeholder="your@email.com" required>
+                        </div>
+
+                        <div>
+                            <label for="message">MESSAGE</label>
+                            <textarea id="message" name="message"
+                                rows="5" placeholder="Write your message..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit">
+                            Send Message <span>→</span>
+                        </button>
+
+                    </form>
+
                 </div>
 
-                <div>
-                    <label for="message">Your Message</label>
-                    <textarea
-                        id="message"
-                        name="message"
-                        rows="5"
-                        placeholder="Write your message"
-                        required
-                    ></textarea>
-                </div>
+            </div>
 
-                <button type="submit">Send Message</button>
-
-            </form>
         </section>
+
 
     </main>
 
